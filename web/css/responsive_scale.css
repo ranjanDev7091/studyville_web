@@ -1,0 +1,52 @@
+/* =========================================================
+   DIGIGYAN STANDARD DESIGN
+   Single Standard 100% Root Scale Across Entire Project
+   ========================================================= */
+:root {
+    --brand-purple: #6445E6;
+    --brand-purple-dark: #5637D6;
+    --brand-purple-shadow: #4328AC;
+    --brand-gold: #FFD84D;
+    --brand-mint: #3EE8B0;
+    --brand-mint-light: #52F7C1;
+    --bg-canvas: #F4F6F9;
+    --text-dark: #1E293B;
+    --text-muted: #94A3B8;
+
+    --radius-sm: 0.875rem;
+    --radius-md: 1.25rem;
+    --radius-lg: 1.625rem;
+    --radius-xl: 2.25rem;
+    --radius-pill: 62.4375rem;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    /* Standard 100% Scale (15px–16px on Desktop) */
+    font-size: clamp(14px, 1.15vw, 16px);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: var(--bg-canvas);
+    font-family: 'Nunito', sans-serif;
+    color: var(--text-dark);
+}
+
+@media (max-width: 900px) {
+    html {
+        font-size: 15px;
+    }
+}
